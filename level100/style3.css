@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Headline:wght@200..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Stack Sans Headline", sans-serif;
+}
+
+body {
+    background: rgb(177, 177, 177);
+}
+
+.hero {
+    height: 280px;
+    background: black;
+    background-size: cover;
+    background-position: right;
+    color: white;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 60px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.logo {
+    font-size: 35px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.hero-content {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    margin-top: -60px;
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    line-height: 1.1;
+}
+
+.hero-text span {
+    color: red;
+}
+
+
+.mma {
+    margin-top: 70px;
+    /* margin-bottom: ; */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mainh {
+    color: #c62828;
+    font-size: 40px;
+}
+
+.mainhspan {
+    font-size: 22px;
+    color: black;
+}
+
+.mainp {
+    margin-top: 40px;
+    width: 250px;
+    font-size: 20px;
+}
+
+.mainimg {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 85px;
+    border-radius: 15px;
+}
+
+.beginner {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.beginner h2 {
+    font-size: 26px;
+    color: #c62828;
+}
+
+.beginner span {
+    font-size: 20px;
+    color: black;
+}
+
+.beginner img {
+    width: 350px;
+    height: 450px;
+    margin-bottom: 20px;
+    border-radius: 25px;
+}
+
+.beginner p {
+    font-size: 19px;
+}
+
+.martialarts-section {
+    margin-bottom: 100px;
+}
+
+.martialarts-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 26px;
+    color: #c62828;
+}
+
+.martialarts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    margin-top: 50px;
+}
+
+.mart {
+    height: 300px;
+    width: 250px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background: white;
+    transition: 0.6s;
+    cursor: pointer;
+}
+
+.mart img {
+    width: 90%;
+    height: 220px;
+    padding-top: 12px;
+    border-radius: 15px;
+}
+
+.mart h3 {
+    margin-top: 12px;
+    font-size: 20px;
+}
+
+.mart:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+@media (max-width: 900px) {
+    .nav {
+        padding: 25px 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .martialarts {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 700px) {
+    .nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .menu {
+        gap: 20px;
+    }
+
+    .hero-content {
+        padding-left: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+        text-align: center;
+    }
+
+    .martialarts {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .logo {
+        font-size: 28px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero {
+        height: 240px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .mainh {
+        font-size: 34px;
+    }
+
+    .mainp {
+        font-size: 18px;
+        width: 220px;
+    }
+
+    .beginner img {
+        width: 280px;
+        height: auto;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-text h1 {
+        font-size: 26px;
+    }
+
+    .mainh {
+        font-size: 30px;
+    }
+
+    .mainhspan {
+        font-size: 18px;
+    }
+
+    .beginner h2 {
+        font-size: 22px;
+    }
+
+    .beginner p {
+        font-size: 17px;
+    }
+
+    .mart {
+        width: 220px;
+        height: auto;
+    }
+
+    .footer p {
+        font-size: 12px;
+    }
+}
